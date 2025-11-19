@@ -1,0 +1,574 @@
+:root {
+  --bg: hsl(240 10% 3.9%);
+  --border: hsl(240 3.7% 15.9%);
+  --text: hsl(0 0% 98%);
+  --accent: hsl(346.8 77.2% 49.8%);
+  --muted: hsl(240 5% 64.9%);
+  --muted-alpha: hsla(240, 5%, 65%, 0.422);
+  --overlay: rgba(0, 0, 0, 0.38);
+  --text-alpha: hsla(0, 0%, 98%, 0.841);
+}
+.Header_container {
+  width: auto;
+  height: 30px;
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.Personal_Details {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.Container_logo {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+.Div_logo_Header {
+  width: 250px;
+  height: auto;
+}
+.Div_Links_Logo {
+  width: auto;
+  height: auto;
+  text-decoration: none;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.Div_logo_Header i {
+  color: var(--accent);
+  font-size: 30px;
+}
+.Div_logo_Header h1 {
+  color: var(--text);
+  font-size: 20px;
+}
+.Mobile_Header_container {
+  display: none;
+}
+.LinksClassname {
+  text-decoration: none;
+  list-style: none;
+}
+.Navegacion {
+  width: auto;
+  height: auto;
+}
+.Links_part1 {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  list-style: none;
+  gap: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+.Nav_Links {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+}
+.Links_part1 li i {
+  margin-right: 10px;
+  font-size: 17px;
+}
+.Links_part1 li > button {
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.Op_Category {
+  width: 120px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  position: absolute;
+  padding: 10px;
+  list-style: none;
+  text-decoration: none;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 8px;
+}
+.Op_Category > li {
+  width: 100%;
+  height: auto;
+  padding: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.Div_search {
+  width: auto;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+.Div_search div {
+  width: 100%;
+  height: 5px;
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+.Div_search div input {
+  width: auto;
+  height: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 15px;
+  background: none;
+  color: var(--text);
+  border: none;
+}
+.Div_search div i {
+  color: var(--text);
+  font-size: 15px;
+}
+.Div_search div input:focus {
+  outline: none;
+}
+.Theme {
+  width: 100px;
+  height: 50px;
+  color: var(--text);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Theme button {
+  font-size: 25px;
+  background: none;
+  color: var(--text);
+  border: none;
+  cursor: pointer;
+}
+.Links_part2 {
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  font-size: 14px;
+  list-style: none;
+  font-weight: 500;
+}
+.Links_part2 .Nav_Links_singIn {
+  color: var(--text);
+  text-decoration: none;
+  width: auto;
+  height: auto;
+  padding: 13px;
+  background: var(--accent);
+  border-radius: 9px;
+}
+.Div_Profile_menu {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+}
+.Div_Profile_menu button {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  cursor: pointer;
+  border: none;
+}
+.Div_Profile_menu button img {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+}
+.Sub_Menu {
+  width: 200px;
+  height: 130px;
+  display: flex;
+  position: absolute;
+  flex-direction: column;
+  margin-left: -154px;
+  margin-top: 10px;
+  background: var(--bg);
+  list-style: none;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 0 0 8px 8px;
+  border: 1px solid var(--border);
+}
+.Sub_Menu li:nth-child(1) {
+  padding: 10px;
+  font-size: 15px;
+  color: var(--text);
+  border-bottom: 1px solid var(--muted-alpha);
+}
+.Sub_Menu li:nth-child(1):hover {
+  background: none;
+}
+.Sub_Menu li:nth-child(1) small {
+  color: var(--muted);
+}
+.Link_Profile_Menu {
+  list-style: none;
+  text-decoration: none;
+  color: var(--text);
+  padding: 10px;
+}
+.Link_Profile_Menu i {
+  margin-right: 10px;
+}
+.Sub_Menu li {
+  padding: 7px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.Mobile_Header_container,
+.ContainerDiv {
+  display: none;
+}
+@media screen and (max-width: 780px) {
+  .ContainerDiv {
+    display: block;
+    width: 100%;
+    height: 100%;
+    
+  }
+  .Mobile_Header_container {
+    width: auto;
+    height: 100%;
+    display: grid;
+    grid-template-rows: repeat(1, 50px);
+    padding: 10px;
+    align-items: center;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  .DivContainer {
+    width: auto;
+    height: 120px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+  }
+  .Header_container {
+    display: none;
+  }
+  .Mobile_Div_logo i {
+    color: var(--accent);
+    font-size: 25px;
+  }
+  .Mobile_Div_logo h1 {
+    color: var(--text);
+    font-size: 20px;
+  }
+  .Mobile_Navegacion {
+    width: 250px;
+    height: auto;
+  }
+  .Mobile_Navegacion .Links_part1 {
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style: none;
+    gap: 15px;
+    display: flex;
+    gap: 20px;
+  }
+
+  .Mobile_Navegacion img {
+    width: 30px;
+    height: 35px;
+  }
+  .Menu_Container {
+    width: auto;
+    height: auto;
+  }
+  .Menu_Container li button {
+    background: none;
+    font-size: 25px;
+    border: none;
+    color: var(--text-alpha);
+    cursor: pointer;
+  }
+  .Sidemenu {
+    width: auto;
+    height: 100%;
+    position: absolute;
+    z-index: 111111;
+  }
+  .SubMenu_Container {
+    width: auto;
+    height: 100%;
+    position: sticky;
+    padding: 5px;
+    list-style: none;
+    text-decoration: none;
+  }
+  .ContainerDiv {
+    width: 100%;
+    height:100%;
+    display: flex;
+    background: var(--overlay);
+ 
+    flex-direction: row-reverse;
+    z-index: 1100000000000;
+    position: fixed;
+  }
+  .Subcontainer {
+    width: 35%;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background: var(--bg);
+    gap: 5px;
+    padding: 20px;
+    position: fixed;
+  }
+  .CloseAside_menu {
+    margin-left: 120px;
+    font-size: 17px;
+    font-weight: 800;
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: var(--text);
+  }
+  .Mobile_SubMenu_Container {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    gap: 25px;
+    list-style: none;
+    text-decoration: none;
+  }
+  .Mobile_SubMenu_Container li i {
+    margin-right: 10px;
+    font-size: 17px;
+  }
+  .Link_Mobile_Sections {
+    color: var(--text);
+    text-decoration: none;
+    list-style: none;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .Mobile_SubMenu_Container button {
+    border: none;
+    background: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .Mobile_Links_part2 {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+    list-style: none;
+    font-weight: 500;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.37);
+    text-align: center;
+  }
+  .Mobile_Links_part2 li {
+    width: 100%;
+    height: auto;
+  }
+  .Mobile_Links_part2 button {
+    width: 100%;
+    height: 35px;
+    border: 1px solid gray;
+    background: none;
+    border-radius: 7px;
+  }
+  .Link_Login {
+    font-size: 14px;
+    color: var(--text);
+    font-weight: 500;
+    padding: 5px;
+    text-decoration: none;
+    list-style: none;
+  }
+  .Link_registrate {
+    width: auto;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 5px;
+    text-decoration: none;
+    list-style: none;
+    color: var(--text);
+  }
+  .Mobile_Links_part2 .Registrate_button {
+    border: none;
+    background: var(--accent);
+  }
+  .Mobile_SubMenu_Container button {
+    cursor: pointer;
+  }
+  .Categorias_Container {
+    width: 100%;
+    height: auto;
+    color: var(--text);
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    padding: 10px;
+    gap: 10px;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .Div_search {
+    width: auto;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+  }
+  .Div_search div {
+    width: 100%;
+    height: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+  }
+  .Div_search div input {
+    width: 100%;
+    height: auto;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .Div_search div i {
+    color: var(--text);
+    font-size: 15px;
+  }
+  .Div_Profile_sections {
+    width: auto;
+    height: auto;
+  }
+  .Container_Section_Options {
+    width: 110px;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 10;
+    align-items: center;
+    position: relative;
+  }
+  .Container_Section_Options span {
+    font-size: 25px;
+    color: rgba(255, 255, 255, 0.877);
+  }
+  .Div_Profile_sections .Btn_imagen {
+    width: auto;
+    height: auto;
+    background: none;
+    border: none;
+  }
+  .Div_Profile_sections li {
+    text-decoration: none;
+    list-style: none;
+    color: var(--text);
+  }
+  .Div_Profile_sections ul {
+    text-decoration: none;
+    list-style: none;
+  }
+  .Div_Profile_sections img {
+    width: 32px;
+    height: 32px;
+    border-radius: 100%;
+    border: 1px solid gray;
+    background: none;
+  }
+  .Mobile_Op_Container {
+    background: var(--bg);
+    position: absolute;
+    width: 200px;
+    height: auto;
+    padding: 10px;
+    font-size: 14px;
+    margin-left: -190px;
+    border-radius: 7px;
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 2px solid var(--border);
+  }
+  .Mobile_Op_Container li {
+    font-size: 15px;
+  }
+  .Mobile_Op_Container li small {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .MenuOp_Mobile {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    gap: 5px;
+    flex-direction: column;
+    border-top: 2px solid var(--muted-alpha);
+  }
+  .LinkMobile {
+    color: var(--text);
+    list-style: none;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .MenuOp_Mobile li {
+    padding: 5px;
+  }
+  .LinkMobile i {
+    font-size: 15px;
+    margin-right: 8px;
+  }
+}

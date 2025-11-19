@@ -1,0 +1,533 @@
+:root {
+  --bg: hsl(240 10% 3.9%);
+  --border: hsl(240 3.7% 15.9%);
+  --text: hsl(0 0% 98%);
+  --accent: hsl(347, 85%, 52%);
+  --muted: hsl(240 5% 64.9%);
+  --muted-alpha: hsla(240, 5%, 65%, 0.422);
+  --overlay: rgba(0, 0, 0, 0.38);
+  --text-alpha: hsla(0, 0%, 98%, 0.841);
+  --Dark-accent: hsl(347, 83%, 33%);
+}
+
+.Item_Container {
+  width: auto;
+  height: 100%;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+.DivCategoria {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.DivCategoria p span {
+  padding: 5px;
+  font-size: 20px;
+  font-weight: 550;
+  color: var(--muted);
+  background: var(--muted-alpha);
+  border: 1px solid var(--text-alpha);
+  border-radius: 8px;
+}
+.DivContainer {
+  width: 900px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.Container_Carts {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.Container_Carts h3 {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--text);
+}
+.Container_Autor {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+.Container_Autor img {
+  width: 55px;
+  height: 55px;
+  border-radius: 100%;
+}
+.Cards_Text {
+  width: 100%;
+  height: auto;
+  padding: 0px 0px 30px 0px;
+  border-bottom: 1px solid var(--border);
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  line-height: 1.5;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+}
+.Container_Autor p {
+  color: var(--text);
+  font-size: 16px;
+}
+.Container_Autor p span {
+  color: var(--muted);
+}
+.Autor_Im {
+  width: 100%;
+  height: 400px;
+}
+.Autor_Im img {
+  width: 100%;
+  height: 100%;
+}
+
+.Container_Inputs {
+  width: 100%;
+  height: auto;
+  display: flex;
+
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 25px;
+}
+
+.Div_Comments {
+  width: auto;
+  height: auto;
+  display: flex;
+
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 20px 15px 20px;
+  border: 1px solid var(--border);
+  gap: 15px;
+  border-radius: 8px;
+}
+.Container_Inputs h3 {
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--text);
+}
+.Div_Comments ul {
+  width: auto;
+  height: 1px;
+  background-color: var(--muted-alpha);
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  list-style: none;
+  align-items: center;
+  padding: 20px;
+
+  color: var(--text);
+  border-radius: 8px 8px 0px 0px;
+}
+
+.Div_Comments ul li {
+  cursor: pointer;
+}
+.Div_Comments textarea {
+  width: auto;
+  height: 65px;
+  border-radius: 0px 0px 8px 8px;
+  background: none;
+  border: 1px solid var(--border);
+  padding: 20px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+}
+.Div_Comments textarea:focus {
+  outline-style: none;
+  border: 1px solid var(--accent);
+}
+.Div_Button_post {
+  width: 100%;
+  height: auto;
+  display: flex;
+
+  justify-content: flex-end;
+}
+.Div_Button_post button {
+  width: 150px;
+  height: 40px;
+  cursor: pointer;
+  margin-left: 10px;
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--accent);
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.Div_Comments button i {
+  margin-right: 10px;
+  font-size: 17px;
+}
+.Div_Autor_Comments {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+.DivInfo_comments {
+  width: auto;
+  height: 80px;
+  max-height: auto;
+  display: flex;
+  flex-direction: row;
+
+  padding: 13px 20px;
+  gap: 20px;
+  align-items: center;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.DivInfo_comments .DivContainer_Profile {
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: 100vh 50px;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+.DivContainer_Profile h4 {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+}
+.DivContainer_Profile h4 small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.DivText {
+  width: auto;
+  height: auto;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 500;
+  overflow-wrap: break-word; /* fuerza el salto de línea */
+  word-wrap: break-word; /* compatibilidad antigua */
+  white-space: normal; /* permite saltos de línea */
+}
+
+.DivInfo_comments img {
+  width: 45px;
+  height: 45px;
+  border-radius: 100%;
+}
+.DivInfo_comments div button {
+  width: 50px;
+  height: auto;
+  background: none;
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+  color: var(--text);
+}
+.Sec_Op_Info {
+  width: auto;
+  height: auto;
+}
+div .DivOp_Post {
+  width: 100px;
+  height: 45px;
+  background: var(--overlay);
+  color: wheat;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+
+  text-align: start;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  margin-left: -90px;
+}
+
+div .DivOp_Post button {
+  width: 100px;
+  height: auto;
+  font-size: 13px;
+  text-align: start;
+  padding: 5px;
+  color: var(--text);
+  font-weight: 550;
+}
+div .DivOp_Post button:nth-child(2) {
+  color: var(--Dark-accent);
+}
+div .DivOp_Post button:hover {
+  background: var(--muted-alpha);
+}
+div .DivOp_Post button i {
+  font-size: 13px;
+  font-weight: 500;
+  margin-right: 10px;
+}
+.Div_Login{
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  padding: 20px;
+  gap: 15px;
+  border-radius: 5px;
+  
+}
+.Div_Login p{
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-alpha);
+}
+.Div_Login button{
+  width: auto;
+  height: 45px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 550;
+  cursor: pointer;
+  border-radius: 7px;
+  background: var(--accent);
+  color: white;
+  border: none;
+
+}
+.Div_Login button i{
+  margin-right: 8px;
+}
+.Link_Login_ToComment{
+  list-style: none;
+  text-decoration: none;
+  color: var(--te);
+}
+@media screen and (max-width: 780px) {
+  .DivCategoria {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .DivCategoria p {
+    width: auto;
+    height: auto;
+  }
+  .DivCategoria span {
+    width: auto;
+    height: auto;
+  }
+  .DivContainer {
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .Container_Carts {
+    width: auto;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  .DivCategoria {
+    width: auto;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .Container_Autor {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+  }
+  .Container_Autor img {
+    width: 45px;
+    height: 45px;
+    border-radius: 100%;
+  }
+  .Autor_Im {
+    width: auto;
+    height: auto;
+  }
+  .Autor_Im img {
+    width: 100%;
+    height: auto;
+  }
+  .Cards_Text {
+    width: auto;
+    height: auto;
+    color: var(--text);
+    padding: 5px 0px 25px 0px;
+    border-bottom: 1px solid var(--border);
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+  }
+  .Cards_Text p {
+    width: auto;
+    height: auto;
+  }
+  .Container_Inputs {
+    width: 100%; /*encabaezdo je*/
+    height: auto;
+    display: flex;
+
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 25px;
+  }
+  .Div_Comments {
+    width: 100%;
+    height: auto;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 20px 15px 20px;
+    border: 1px solid var(--border);
+    gap: 15px;
+    border-radius: 8px;
+  }
+  .Div_Autor_Comments {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0px;
+  }
+  .DivInfo_comments .DivContainer_Profile {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+  }
+  .Container_Carts h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .Item_Container {
+    width: auto;
+    height: auto;
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .Div_Comments {
+    width: auto;
+    height: auto;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 20px 15px 20px;
+    border: 1px solid var(--border);
+    gap: 15px;
+    border-radius: 8px;
+  }
+  .Div_Button_post {
+    width: auto;
+    height: auto;
+    display: flex;
+
+    justify-content: flex-end;
+  }
+  .Div_Button_post button {
+    width: auto;
+    height: 35px;
+    cursor: pointer;
+    margin-left: 10px;
+    border-radius: 8px;
+    color: var(--text);
+    background: var(--accent);
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px;
+  }
+
+  
+.Div_Login{
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  padding: auto;
+  gap: 15px;
+  border-radius: 5px;
+  
+}
+.Div_Login p{
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-alpha);
+}
+.Div_Login button{
+  width: auto;
+  height: 45px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 550;
+  cursor: pointer;
+  border-radius: 7px;
+  background: var(--accent);
+  color: white;
+  border: none;
+
+}
+.Div_Login button i{
+  margin-right: 8px;
+}
+.Link_Login_ToComment{
+  list-style: none;
+  text-decoration: none;
+  color: var(--te);
+}
+}

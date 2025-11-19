@@ -1,0 +1,213 @@
+:root {
+  --bg: hsl(240 10% 3.9%);
+  --border: hsl(240 3.7% 15.9%);
+  --text: hsl(0 0% 98%);
+  --accent: hsl(346.8 77.2% 49.8%);
+  --muted: hsl(240 5% 64.9%);
+  --muted-alpha: hsla(240, 5%, 65%, 0.422);
+  --overlay: rgba(0, 0, 0, 0.38);
+  --text-alpha: hsla(0, 0%, 98%, 0.841);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  width: auto;
+  height: 100%;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background: hsl(240 10% 3.9%);
+}
+.Container_New_Post {
+  width: auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.Container_Main_Info {
+  width: auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  
+  gap: 20px;
+  padding: 20px;
+  border: var(--border);
+  color: var(--text);
+}
+.All_Container {
+  width: auto;
+  height: auto;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.Container_Main_Info button {
+    width: 250px;
+  font-size: 17px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  color: var(--text-alpha);
+  text-align: center;
+}
+ 
+.Container_Main_Info button i {
+  margin-right: 8px;
+  font-size: 17px;
+}
+.Container_Main_Info .Link_Add_post {
+  text-decoration: none;
+  color: var(--text-alpha);
+}
+.Container_Main_Info .Link_Add_post:hover{
+    color:var(--accent) ;
+}
+.Main_Info {
+  width: 900px;
+  height: auto;
+  display: flex;
+
+  flex-direction: column;
+  gap: 40px;
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.Main_Info h3 {
+  font-size: 35px;
+  font-weight: 550;
+  color: var(--text);
+}
+.Main_Componets {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+}
+.Main_Componets div {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.Main_Componets div span{
+  color: rgb(220, 80, 80);
+  font-size: 13px;
+  font-weight: 450;
+}
+.Main_Componets div input {
+  width: auto;
+  height: auto;
+  padding: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.Main_Componets div input:focus {
+  outline: none;
+  border: 1px solid var(--accent);
+}
+.Main_Componets div input::placeholder {
+  color: var(--text-alpha);
+  font-size: 13px;
+  font-weight: 450;
+}
+.Main_Componets div textarea {
+  background: none;
+  max-height: auto;
+  font-size: 14px;
+  width: auto;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  field-sizing: content;
+}
+.Main_Componets div label {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+}
+.Main_Componets div textarea::placeholder {
+  color: var(--text-alpha);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.Main_Componets div:nth-child(2) textarea {
+  height: 70px;
+
+}
+.Main_Componets div:nth-child(3) textarea {
+  height: 150px;
+}
+.Main_Info button {
+  width: auto;
+  height: 45px;
+  font-size: 14px;
+  font-weight: 500;
+  background: var(--accent);
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.Main_Info button:hover {
+  background: hsl(347, 68%, 52%);
+}
+
+.Main_Componets div textarea:focus {
+  outline: none;
+  border: 1px solid var(--accent);
+}
+.DivButton_Add_Op{
+  width: 100%;
+height: auto;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+gap: 15px;
+}
+.DivButton_Add_Op button{
+  width: 100%;
+}
+@media screen and (max-width: 780px) {
+    .Main_Info {
+  width: 100%;
+  height: auto;
+  display: flex;
+
+  flex-direction: column;
+  gap: 40px;
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 8px;
+}
+.Container_Main_Info input{
+  font-size: 14px;
+}
+.Main_Info h3 {
+  font-size: 20px;
+  font-weight: 550;
+  color: var(--text);
+}
+ 
+}

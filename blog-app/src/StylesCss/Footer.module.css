@@ -1,0 +1,77 @@
+:root {
+  --bg: hsl(240 10% 3.9%);
+  --border: hsl(240 3.7% 15.9%);
+  --text: hsl(0 0% 98%);
+  --accent: hsl(346.8 77.2% 49.8%);
+  --muted: hsl(240 5% 64.9%);
+  --muted-alpha: hsla(240, 5%, 65%, 0.422);
+  --overlay: rgba(0, 0, 0, 0.38);
+  --text-alpha: hsla(0, 0%, 98%, 0.841);
+}
+.Footer {
+  width: auto;
+  height: 40px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--muted-alpha);
+}
+.Footer div {
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+}
+.Footer div i {
+  font-size: 20px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.Footer div h5 {
+  font-size: 17px;
+  color: var(--text);
+}
+.Footer p {
+  font-size: 14px;
+  font-weight: 550;
+  color: var(--muted);
+}
+@media screen and (max-width: 780px) {
+  .Footer {
+    width: auto;
+    height: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--muted-alpha);
+    gap: 20px;
+  }
+  .Footer div {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+  }
+  .Footer div i {
+    font-size: 20px;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .Footer div h5 {
+    font-size: 25px;
+    color: var(--text);
+  }
+  .Footer p {
+    font-size: 13px;
+    font-weight: 550;
+    color: var(--muted);
+  }
+}

@@ -1,0 +1,168 @@
+:root {
+  --bg: hsl(240 10% 3.9%);
+  --border: hsl(240 3.7% 15.9%);
+  --text: hsl(0 0% 98%);
+  --accent: hsl(346.8 77.2% 49.8%);
+  --muted: hsl(240 5% 64.9%);
+  --muted-alpha: hsla(240, 5%, 65%, 0.422);
+  --overlay: rgba(0, 0, 0, 0.38);
+  --text-alpha: hsla(0, 0%, 98%, 0.841);
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background: hsl(240 10% 3.9%);
+}
+.Login_Container {
+  width: auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--bg);
+}
+
+.Container_Login {
+  width: 350px;
+  height: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  gap: 15px;
+  border: 1px solid var(--border);
+}
+.Container_Login h4 {
+  font-size: 25px;
+  font-weight: 650;
+  text-align: center;
+  color: var(--text);
+}
+.Container_Login h4 span {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-alpha);
+}
+.Main_Login_Container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.DivLoader {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.484);
+  display: flex;
+  z-index: 10000;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  background: var(--overlay);
+}
+.DivLoader div {
+  width: 100px;
+  height: 100px;
+  background: var(--text-alpha);
+  border: 1px solid var(--border);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  border-radius: 8px;
+}
+.Div_Login_Co {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.Div_Login_Co div {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.Div_Login_Co div label {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.Div_Login_Co div input {
+  width: auto;
+  height: 25px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 550;
+}
+.Div_Login_Co p {
+  color: var(--text);
+  font-size: 14px;
+}
+.Div_Login_Co div input:focus {
+  outline-style: none;
+  border: 1px solid var(--accent);
+}
+.Div_Login_Co button {
+  width: 100%;
+  height: 43px;
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 650;
+  background: var(--accent);
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.Div_Login_Co button:hover {
+  background: hsl(347, 73%, 54%);
+}
+.LinkLogin {
+  width: fit-content;
+  color: var(--text);
+}
+div .Login_Op_Details {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: var(--text-alpha);
+}
+.Div_Login_Co div small {
+  color: rgba(255, 0, 0, 0.561);
+  font-size: 13px;
+  font-weight: 450;
+}
+
+@media screen and (max-width: 780px){
+    .Container_Login {
+  width: 305px;
+  height: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  gap: 15px;
+  border: 1px solid var(--border);
+}
+}
