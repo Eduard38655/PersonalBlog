@@ -11,7 +11,7 @@ const PageNotFound=lazy(()=>import("./LayoutPages/PageNotFound.jsx"))
 
 function App() {
   return (
-    <BrowserRouter basename="/blog-app">
+    <BrowserRouter basename="/PersonalBlog">
       <Suspense fallback={<div>Loading...</div>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
